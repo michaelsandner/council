@@ -44,7 +44,159 @@
     "issuedOn": "22. Januar 2026",
     "signedBy": "Habel, Erster Bürgermeister"
   },
+  "minutes": {
+    "heading": "76. Sitzung des Hauptausschusses",
+    "sessionNumber": 76,
+    "date": "2026-01-29",
+    "startTime": "16:30",
+    "endTime": "17:23",
+    "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
+    "present": [
+      {
+        "role": "Stellvertretender Vorsitzender",
+        "members": [
+          {
+            "name": "Ell, Christian"
+          }
+        ]
+      },
+      {
+        "role": "Ausschussmitglieder",
+        "members": [
+          {
+            "name": "Durlak, Manfred"
+          },
+          {
+            "name": "Erhart, Wolfgang"
+          },
+          {
+            "name": "Jäger, Alfred",
+            "note": "ab TOP 4"
+          },
+          {
+            "name": "Plevka, Melanie, Zweite Bürgermeisterin"
+          },
+          {
+            "name": "Schwämmlein, Gerd"
+          }
+        ]
+      },
+      {
+        "role": "Stellvertreter",
+        "members": [
+          {
+            "name": "Vogel, Oliver",
+            "note": "für Stadtrat Ströbel"
+          },
+          {
+            "name": "Weber, Thomas",
+            "note": "für Stadträtin Osswald"
+          }
+        ]
+      },
+      {
+        "role": "Zuhörer aus dem Stadtrat",
+        "members": [
+          {
+            "name": "Meyer, Evelyn"
+          }
+        ]
+      }
+    ],
+    "absent": [
+      {
+        "role": "Erster Bürgermeister",
+        "members": [
+          {
+            "name": "Habel, Jürgen"
+          }
+        ]
+      },
+      {
+        "role": "Ausschussmitglieder",
+        "members": [
+          {
+            "name": "Osswald, Birgit"
+          },
+          {
+            "name": "Ströbel, Rainer"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "number": "1.",
+        "title": "Erlass einer Rechtsverordnung über verkaufsoffene Sonntage im Jahr 2026 vertagt"
+      },
+      {
+        "number": "2.",
+        "title": "Marktfestsetzungen für das Jahr 2026 nach §69 GewO",
+        "facts": "Die Stadt Langenzenn beabsichtigt im Jahr 2026 folgende Märkte zu veranstalten:\n\n   29.05.2026 - 02.06.2026 Langenzenner Kirchweih    19.07.2026 Trödelmarkt    12.09.2026 Altstadtfest    13.12.2026 Weihnachtsmarkt",
+        "decision": "Der Hauptausschuss beschließt die Marktfestsetzung gemäß § 69 Abs. 1 GewO für folgende Märkte:\n\nSpezialmarkt: Langenzenner Weihnachtsmarkt Am Sonntag, dem 13.12.2026 von 11:00 Uhr bis 19:00 Uhr im Bereich Hindenburgstraße, Rosenstraße, Friedrich-Ebert-Straße, Prinzregentenplatz, Martin-Luther-Platz und Klosterstraße\n\nJahrmarkt: Langenzenner Kirchweih Von Freitag, dem 29.05.2026 bis einschl. Dienstag, dem 02.06.2026 von frühstens 07:00 Uhr bis spätestens 22:00 Uhr im Bereich Friedrich-Ebert-Straße, Sanktustorstraße, Prinzregentenplatz, Hindenburgstraße, Rosentraße, Martin-Luther-Platz\n\nLangenzenner Trödelmarkt am Sonntag, dem 19.07.2026 von 11:00 Uhr bis 17:00 Uhr im Bereich der Altstadt zwischen Friedrich-Ebert-Straße/Einmündung Sanktustorstraße bis zur Hindenburgstraße/Einmündung Alte Zennstraße, Rosenstraße, Prinzregentenplatz und Martin-Luther-Platz\n\nLangenzenner Altstadtfest Am Samstag, de 19.07.2026 von 11:00 Uhr bis 22:00 Uhr im Bereich der Altstadt zwischen Hindenburgstraße, Prinzregentenplatz, Rosenstraße, Friedrich-Ebert-Straße",
+        "vote": {
+          "summary": "einstimmig beschlossen",
+          "inFavour": 7,
+          "against": 0
+        }
+      },
+      {
+        "number": "3.",
+        "title": "Regionalmarkt: Absage für 2026 und Neukonzeption für 2027",
+        "facts": "Wie bereits in der Sitzung des Haupausschusses im Dezember 2025 vorgebracht, lässt das Interesse am Regionalmarkt konstant nach, während die Kosten stetig weiter steigen. Und das\n\nweiterhin von der Stadt beworbene Konzept des Regionalmarktes wird auch nicht mehr erfüllt. Die Verwaltung empfiehlt aus dem Grund, den Regionalmarkt für 2026 auszusetzen und neu zu konzipieren. 2027 kann er dann unter dem Namen „Schlemmer- und Kreativmarkt“ wieder stattfinden. Es wird zudem eine Zusammenarbeit mit dem sich im Februar 2026 gründenden örtlichen Kunstverein angestrebt um den neuen Markt attraktiver zu gestalten.\n\nIm Dezember wurde vom Gremium unter anderem vorgeschlagen den Regionalmarkt von Frühling 2026 auf Herbst 2026 zu verlegen. Da sich der Regionalmarkt hauptsächlich an gewerbliche Anbieter richtet rät die Verwaltung von dieser Verlegung in den Herbst aus folgenden Gründen ab:  Im September findet bereits das Langenzenner Altstadtfest statt  Im September und Oktober finden 3 Kirchweihen in den Langenzenner Außenorten statt  Im September und Oktober finden viele Kirchweihen im Landkreis unter anderem die Michaelis Kirchweih statt  Anfang September findet außerdem das Nürnberger Volksfest statt und Ende September – Anfang Oktober der Nürnberger Herbstmarkt  Der Raindorfer Herbstzauber findet im Oktober statt  Im November finden bereits erste Weihnachtsmärkte im Landkreis statt  Im Dezember findet der Langenzenner Weihnachtsmarkt statt\n\nDa so viele große Veranstaltungen im Herbst stattfinden, wäre der eintägige Regionalmarkt im Herbst für gewerbliche Betreiber sowohl zeitlich als auch finanziell eher uninteressant. Weswegen eine rege Teilnahme eher fraglich ist.\n\nEin weiterer Aspekt der gegen den Regionalmarkt 2026 spricht, ist der zeitliche Aspekt für die Organisation. In der Regel beginnen die Vorbereitungen für den Regionalmarkt am Jahresende des Vorjahres. Die Anmeldungen für den Regionalmarkt beginnen üblicherweise im Herbst des Vorjahres, ebenso die Terminfestlegung des Regionalmarktes. All dies ist bisher nicht erfolgt, da bis zum jetzigen Zeitpunkt unklar ist ob der Regionalmarkt 2026 stattfinden wird. Eine ordnungsgemäße Ausrichtung des Marktes in 2026 durch die Stadtverwaltung kann so kurzfristig nicht 100% gewährleistet werden.",
+        "decision": "Der Haupausschuss stimmt der Absage für den Regionalmarkt 2026 zu. Die Verwaltung wird mit der Neukonzeption des Marktes für 2027 beauftragt.",
+        "vote": {
+          "summary": "einstimmig beschlossen",
+          "inFavour": 7,
+          "against": 0
+        }
+      },
+      {
+        "number": "4.",
+        "title": "Antrag auf eine ebenerdige Grabplatte an einem Baumgrab",
+        "facts": "Bei der Friedhofsverwaltung ging ein Antrag auf Genehmigung einer ebenerdigen Grabplatte aus Granit an einem Urnenbaumgrab auf dem Waldfriedhof ein.\n\nLt. Friedhofs- und Bestattungssatzung ist ein Urnenbaumgrab eine Urnennaturgrabstelle (§ 13 Abs. 1 FBestS), an Naturgrabstellen dürfen keine Grabmäler, Einfassungen usw. errichtet werden, Bepflanzung und Grabschmuck ist nicht zugelassen (§ 13 Abs. 3 FBestS). Die Pflege der Naturgrabstellen erfolgt durch unseren Bauhof, Pflege- und Mäharbeiten werden durch angebrachten Grabdenkmäler und Trauerfloristik erheblich erschwert und beeinträchtigt. Es sollten daher keine Ausnahmen von der bestehenden Friedhofs- und Bestattungssatzung für Urnenbaumgräber zugelassen werden.\n\nDie im Antrag erwähnte nicht genehmigte bestehende Granitplatte an einem anderen Baumgrab wurde durch unseren Bauhof bereits entfernt.",
+        "decision": "Der Hauptausschuss beschließt den Antrag abzulehnen.",
+        "vote": {
+          "summary": "einstimmig beschlossen",
+          "inFavour": 8,
+          "against": 0
+        }
+      },
+      {
+        "number": "5.",
+        "title": "Bericht über die Finanzsituation für das Kalenderjahr 2025 (Kassenstatistik)",
+        "facts": "Die aktuellen Zahlen über die Einnahme- und Ausgabesituation, sowie über die Liquiditätslage der Stadt Langenzenn, werden im Rahmen einer Berichterstattung, dem Hauptausschuss bekannt gegeben.\n\nGruppierungsübersicht - Hauptgruppen\n\nGruppierung Nr.           Bezeichnung                                         2025         2024 0            Steuern, allgemeine Zuweisungen                21.767.399   20.060.169 1            Einnahmen aus Verwaltung und Betrieb           12.174.198   11.125.863 2            Sonstige Finanzeinnahmen                        1.861.681    1.129.628 3            Einnahmen des Vermögenshaushaltes               6.162.002   12.999.595\n\nSumme Einnahmen                                41.965.280   45.315.255\n\n4         Personalausgaben                                8.235.867    7.721.242 Sächlicher Verwaltungs- u. Betriebsauf5         wand                                            2.940.331    2.940.284 Sächlicher Verwaltungs- u. Betriebsauf6         wand                                            8.222.638    6.799.127 7         Zuweisungen und Zuschüsse                       4.572.660    4.655.754 8         Sonstige Finanzausgaben                        11.853.399   12.134.276 9         Ausgaben des Vermögenshaushaltes                4.915.319    6.887.105\n\nSumme Ausgaben                                 40.740.214   41.137.788\n\nSaldo                                           1.225.066    4.177.467\n\nSchulden     Schuldenstand am 31.12.                        13.848.036   14.870.523 Kassenkredit Stand am 31.12.                            0            0\n\nEntwicklung des Gewerbesteuer-Istaufkommen\n\n2023               2024             2025 1. Quartal       1.453.155,23       1.206.753,97     2.431.507,03 2. Quartal       1.468.521,28       1.812.528,27     1.728.490,60 3. Quartal       1.516.288,81       1.614.338,24     1.565.039,02\n\n4. Quartal      2.084.123,90        1.709.529,20     1.320.507,81 Summe           6.522.089,22        6.343.149,68     7.045.544,46 HH-Ansatz         5.500.000,00       5.800.000,00     7.200.000,00",
+        "decision": "Der Ausschuss nimmt Kenntnis."
+      },
+      {
+        "number": "6.",
+        "title": "Anpassung der Verrechnungssätze für den Bauhof und die Kläranlage der Stadt Langenzenn",
+        "facts": "Dem Hauptausschuss wird eine aktualisierte Übersicht der Verrechnungssätze für den Bauhof und die Kläranlage der Stadt Langenzenn vorgelegt.\n\nHierfür wurden bei verschiedenen Städten und Gemeinden sowie Firmen die Verrechnungssätze abgefragt um marktübliche Preise zu ermitteln. Wobei festzustellen ist, dass es sich hier nur um Orientierungswerte handelt, da der Fuhr- und Gerätepark der gemeindlichen Baubetriebshöfe bzw. Firmen nicht hundertprozentig vergleichbar ist. Insbesondere erfolgt von Seiten der Kommunen die Fuhr- und Geräteparkbeschaffung nach dem jeweiligen örtlichen Bedarf und den örtlichen Gegebenheiten.\n\nDie Übersicht der Verrechnungssätze liegt der Niederschrift als Anlage 1 bei.",
+        "decision": "Der Hauptausschuss beschließt die Anpassung der Verrechnungssätze für den Bauhof und die Kläranlage der Stadt Langenzenn zum 01.01.2026 entsprechend dem vorliegenden Entwurf.",
+        "vote": {
+          "summary": "einstimmig beschlossen",
+          "inFavour": 8,
+          "against": 0
+        }
+      },
+      {
+        "number": "7.",
+        "title": "Mitteilungen"
+      },
+      {
+        "number": "7.1.",
+        "title": "Kinotour - Mitteilung aus dem Citymanagement",
+        "facts": "Zuschlag für N-ERGIE Kinotour 2026 in Langenzenn Die Stadt Langenzenn hat zum zweiten Mal den Zuschlag für die N-ERGIE Kinotour erhalten. Das Event soll am Sonntag, 06. September 2026 ab 18 Uhr stattfinden. Der genaue Standort wird noch abgestimmt. 2019 wurde das erste Mal ein Freiluftkino am Prinzregentenplatz erfolgreich mit N-ERGIE in Kooperation mit dem Citymanagement sowie Unterstützung durch den städtischen Bauhof, die Stadtwerke Langenzenn sowie ehrenamtlichen Helfern veranstaltet.\n\nSinn und Zweck der Kinotour Seit 2005 reist die N-ERGIE mit ihrem mobilen Kino jeden Sommer durch ihr Netzgebiet und sorgt mit unterhaltungsreichem Freiluftflimmern für stimmungsvolle Sommernächte in der Region – und an Orten, die kein eigenes Kino haben.\n\nDie N-ERGIE möchte mit diesen speziellen und stimmungsvollen Kinoabenden zum einen zu einer lebenswerten Region beitragen und zum anderen Verantwortung übernehmen vor Ort. Denn: Die durch den Eintritt generierten Einnahmen gehen in jeder Kommune einem selbst\n\nbestimmten guten Zweck zu. Eine Win-win-Situation sind die Aufführungen auch für ansässige Vereine, die durch den Verkauf von Essen und Getränken ebenfalls vom bunten Leinwandspektakel profitieren. Nachfolgend der Link zum Video des damaligen Kinoevents in Langenzenn: https://magazin.n-ergie.de/artikel/kinotour/ Weitere Detailinfos folgen im nächsten Hauptausschuss am 26. Februar 2026."
+      },
+      {
+        "number": "8.",
+        "title": "Sonstiges",
+        "facts": "Es liegen keine Beratungsgegenstände vor."
+      }
+    ]
+  },
   "sources": {
-    "announcement": "181421"
+    "announcement": "181421",
+    "minutes": "188931"
   }
 }

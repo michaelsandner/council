@@ -16,7 +16,79 @@
     "issuedOn": "11. Juni 2026",
     "signedBy": "Ell, Erster Bürgermeister"
   },
+  "minutes": {
+    "heading": "1. Sitzung des Hauptausschusses",
+    "sessionNumber": 1,
+    "date": "2026-06-17",
+    "startTime": "17:00",
+    "endTime": "18:25",
+    "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
+    "present": [
+      {
+        "role": "Erster Bürgermeister",
+        "members": [
+          {
+            "name": "Ell, Christian"
+          }
+        ]
+      },
+      {
+        "role": "Ausschussmitglieder",
+        "members": [
+          {
+            "name": "Bauereiß, Jörg"
+          },
+          {
+            "name": "Durlak, Manfred"
+          },
+          {
+            "name": "Goos, André"
+          },
+          {
+            "name": "Jäger, Alfred"
+          },
+          {
+            "name": "Kesselring, Florian"
+          },
+          {
+            "name": "Kimberger, Michael"
+          },
+          {
+            "name": "Plevka, Melanie, Zweite Bürgermeisterin"
+          }
+        ]
+      },
+      {
+        "role": "Stellvertreter",
+        "members": [
+          {
+            "name": "Weber, Thomas",
+            "note": "Vertretung für Stadträtin Osswald"
+          }
+        ]
+      }
+    ],
+    "absent": [
+      {
+        "role": "Ausschussmitglieder",
+        "members": [
+          {
+            "name": "Osswald, Birgit"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "number": "1.",
+        "title": "Haushaltsplanberatungen 2026 der Stadt Langenzenn; hier: Fortsetzung der Vorberatungen",
+        "facts": "1. Bürgermeister Ell informiert die Mitglieder des Hauptausschusses über den neuen Haushaltsplanentwurf der Verwaltung. Der Entwurf enthält keine genehmigungspflichtigen Bestandteile mehr und könnte dem Stadtrat zur Beschlussfassung vorgelegt werden. Im Ratsinformationssystem wird der aktuelle Entwurf allen Stadtratsmitgliedern zur Verfügung gestellt. Für die finale Beschlussfassung im Stadtrat fehlen lediglich noch die Daten aus dem Wirtschaftsplan der Stadtwerke. Im Rahmen einer Hauptausschusssitzung, vor der terminierten Stadtratssitzung, am 15.07.2026, haben die Fraktionen noch die Möglichkeit Anträge zum Haushalt 2026 zu stellen. Es wird darauf hingewiesen, dass entsprechende Finanzierungsvorschläge nach §26 Abs 1 Satz 4 der Geschäftsordnung enthalten sein sollen. Letztendlich soll die Verabschiedung des Haushaltes 2026 noch vor der Sommerpause erfolgen. Hierfür ist am 29.07.2026 eine Stadtratssitzung eingeplant. Er bedankt sich bei der Kämmerin und der Verwaltung für die zügige Fertigstellung des Haushaltsplanes 2026. Anschließend stellt die Kämmerin anhand einer Auflistung, welchen den Stadträten als Tischvorlage vorliegt, die größeren Änderungen zum ersten Haushaltsplanentwurf dar. Im Rahmen dieser Vorstellung können die Stadträte hierzu an die Verwaltung Fragen zu einzelnen Positionen und Sachverhalten stellen.\n\nFolgende Anfragen werden an die Verwaltung weitergegeben: Stadtrat Kimberger bittet um die Mitteilung der aktuellen Geburtenraten und Prognosen für die kommenden Jahre. Diese Themen sollen in einer der kommenden Sitzung des Sozial-, Bildungs- und Kulturausschusses vorgestellt und beraten werden.\n\nStadträtin Plevka erkundigt sich nach den unterschiedlichen Betreuungsschlüsseln für die beiden Kindertagesstätte Wurzelkinder und Plapperkiste und ob damit verbunden ein unterschiedlicher Beitragssatz möglich ist. Dies und die Entwicklung der Kindertagesstätten soll im Sozial-, Bildungs- und Kulturausschuss vorgestellt und beraten werden.",
+        "decision": "Der Ausschuss nimmt Kenntnis."
+      }
+    ]
+  },
   "sources": {
-    "announcement": "185007"
+    "announcement": "185007",
+    "minutes": "188937"
   }
 }

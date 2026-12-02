@@ -32,7 +32,112 @@
     "issuedOn": "9. Juli 2026",
     "signedBy": "Ell, Erster Bürgermeister"
   },
+  "minutes": {
+    "heading": "2. Sitzung des Hauptausschusses",
+    "sessionNumber": 2,
+    "date": "2026-07-15",
+    "startTime": "17:00",
+    "endTime": "18:08",
+    "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
+    "present": [
+      {
+        "role": "Erster Bürgermeister",
+        "members": [
+          {
+            "name": "Ell, Christian"
+          }
+        ]
+      },
+      {
+        "role": "Ausschussmitglieder",
+        "members": [
+          {
+            "name": "Bauereiß, Jörg"
+          },
+          {
+            "name": "Goos, André"
+          },
+          {
+            "name": "Kimberger, Michael"
+          },
+          {
+            "name": "Osswald, Birgit"
+          },
+          {
+            "name": "Plevka, Melanie, Zweite Bürgermeisterin"
+          }
+        ]
+      },
+      {
+        "role": "Stellvertreter",
+        "members": [
+          {
+            "name": "Ammon, Erich",
+            "note": "Stellvertreter für Stadtrat Jäger"
+          },
+          {
+            "name": "Weber, Thomas",
+            "note": "Stellvertreter für Stadtrat Durlak"
+          }
+        ]
+      }
+    ],
+    "absent": [
+      {
+        "role": "Ausschussmitglieder",
+        "members": [
+          {
+            "name": "Durlak, Manfred"
+          },
+          {
+            "name": "Jäger, Alfred"
+          },
+          {
+            "name": "Kesselring, Florian"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "number": "1.",
+        "title": "Haushaltsplanberatungen 2026 der Stadt Langenzenn"
+      },
+      {
+        "number": "1.1.",
+        "title": "Anträge der Stadtratsfraktionen zum Haushalt",
+        "facts": "Die Kämmerin der Stadt Langenzenn frägt die Stadtratsfraktionen, ob diese Anträge zum Haushalt 2026 haben.\n\nHerr Stadtrat Ammon spricht im Namen der Freien Wähler und schildert, dass diese -aufgrund der angespannten Lage des Haushalts – keinen Antrag stellen werden.\n\nFrau Stadträtin Osswald spricht im Namen der CSU und gibt ebenso bekannt, dass diese keinen Antrag stellen werden.\n\nHerr Stadtrat Kimberger spricht im Namen der Bündnis 90 / die Grünen, und bestätigt, dass auch diese keinen Antrag stellen werden.\n\nHerr Stadtrat Goos spricht im Namen der SPD und auch diese verzichten auf eine Antragsstellung.\n\nHerr Stadtrat Bauereiß spricht im Namen der AFD und erklärt, dass diese sich dem anschließen und keinen Antrag stellen."
+      },
+      {
+        "number": "1.2.",
+        "title": "Haushaltsplanberatungen 2026 der Stadt Langenzenn; hier: Fortsetzung der Vorberatungen",
+        "facts": "Die Verwaltung stellt den Mitgliedern des Hauptausschusses verschiedene Änderungen der mittelfristigen Finanzplanung vor.\n\nDer Hauptausschuss beauftragt die Verwaltung die vorgestellten Änderungen der mittelfristigen Finanzplanung in den finalen Haushaltsplan einzuarbeiten.\n\nDie Kämmerin legt den Entwurf der Haushaltssatzung 2026 der Stadt Langenzenn vom 15.07.2026 zur Empfehlung an den Stadtrat vor. Diese liegt der Niederschrift als Anlage 1 bei. Der Hauptausschuss stellt fest, dass der Wirtschaftsplan der Stadtwerke erst kurz vor der Sitzung eingereicht wurde und eine abschließende Befassung nicht möglich war. Deshalb bitten die Mitglieder des Hauptausschusses einen Vorbehalt zum Wirtschaftsplan der Stadtwerke in die Beschlussfassung aufzunehmen. Stadtrat Kimberger bittet um eine Vorstellung zur Liquidität der Stadtwerke in der kommenden Sitzung des Hauptausschusses.",
+        "decision": "Der Hauptausschuss nimmt vom vorliegenden Entwurf der Haushaltssatzung 2026 der Stadt Langenzenn vom 15.07.2026 Kenntnis und empfiehlt dem Stadtrat die Beschlussfassung der Haushaltssatzung 2026 der Stadt Langenzenn samt Anlagen, wie Haushaltsplan und Finanzplan mit Investitionsprogramm, vorbehaltlich etwaiger Änderungen durch den noch zu besprechenden Wirtschaftsplan der Stadtwerke Langenzenn.",
+        "vote": {
+          "summary": "einstimmig beschlossen",
+          "inFavour": 8,
+          "against": 0
+        }
+      },
+      {
+        "number": "2.",
+        "title": "Haushaltsplanung 2026 der Hospitalstiftung Langenzenn; hier: Vorberatung des Verwaltungs- und Vermögenshaushaltes",
+        "facts": "Die Kämmerin legt den Entwurf der Haushaltssatzung 2026 der Hospitalstiftung Langenzenn vom 09.07.2026 und den Entwurf des Haushaltsplanes 2026 der Hospitalstiftung Langenzenn zur Empfehlung an den Stadtrat vor.",
+        "decision": "Der Hauptausschuss nimmt Kenntnis und empfiehlt dem Stadtrat die Beschlussfassung des vorliegenden Entwurfes der Haushaltssatzung 2026 der Hospitalstiftung Langenzenn vom 09.07.2026 samt Anlagen, wie Haushaltsplan und Finanzplan mit Investitionsprogramm.",
+        "vote": {
+          "summary": "einstimmig beschlossen",
+          "inFavour": 8,
+          "against": 0
+        }
+      },
+      {
+        "number": "3.",
+        "title": "Sonstiges Es liegen keine Beratungsgegenstände vor."
+      }
+    ]
+  },
   "sources": {
-    "announcement": "185658"
+    "announcement": "185658",
+    "minutes": "186088"
   }
 }

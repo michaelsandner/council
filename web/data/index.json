@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T02:02:16.335183Z",
+  "generatedAt": "2026-12-02T15:40:35.454599Z",
   "source": "https://www.buergerinfo-langenzenn.de",
   "parserVersion": 4,
   "meetings": [
@@ -8,7 +8,13 @@
       "title": "Hauptausschuss",
       "date": "2026-12-16",
       "startTime": "18:00",
-      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
+      "announcement": {
+        "id": "188958",
+        "kind": "announcement",
+        "label": "BMÖffentliche Bekanntmachung",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=188958&type=do&smcmode=32832"
+      }
     },
     {
       "id": "3457",
@@ -42,6 +48,7 @@
       "title": "Rechnungsprüfungsausschuss",
       "date": "2026-12-01",
       "startTime": "18:00",
+      "endTime": "19:40",
       "location": "Finanzverwaltung, Sozialraum 2. Stock, Friedrich-Ebert-Straße 7, Langenzenn"
     },
     {
@@ -304,6 +311,12 @@
         "kind": "announcement",
         "label": "BMÖffentliche Bekanntmachung",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=186011&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "188928",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo-",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=188928&type=do&smcmode=32832"
       }
     },
     {
@@ -346,6 +359,12 @@
         "kind": "announcement",
         "label": "BMÖffentliche Bekanntmachung",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=185657&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "188927",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo-",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=188927&type=do&smcmode=32832"
       }
     },
     {
@@ -360,6 +379,12 @@
         "kind": "announcement",
         "label": "BMÖffentliche Bekanntmachung",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=185658&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "186088",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo-",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=186088&type=do&smcmode=32832"
       }
     },
     {
@@ -402,6 +427,12 @@
         "kind": "announcement",
         "label": "BMÖffentliche Bekanntmachung",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=185007&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "188937",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo-",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=188937&type=do&smcmode=32832"
       }
     },
     {
@@ -476,6 +507,12 @@
         "kind": "announcement",
         "label": "BMÖffentliche Bekanntmachung",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=183946&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "188929",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo-",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=188929&type=do&smcmode=32832"
       }
     },
     {
@@ -552,6 +589,12 @@
         "kind": "announcement",
         "label": "BMÖffentliche Bekanntmachung",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=182998&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "188930",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo-",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=188930&type=do&smcmode=32832"
       }
     },
     {
@@ -746,6 +789,12 @@
         "kind": "announcement",
         "label": "BMÖffentliche Bekanntmachung",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181421&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "188931",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo-",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=188931&type=do&smcmode=32832"
       }
     },
     {
