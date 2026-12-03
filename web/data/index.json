@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:40:35.454599Z",
+  "generatedAt": "2026-12-03T20:12:37.886377Z",
   "source": "https://www.buergerinfo-langenzenn.de",
   "parserVersion": 4,
   "meetings": [
@@ -35,6 +35,7 @@
       "title": "Stadtrat Langenzenn",
       "date": "2026-12-02",
       "startTime": "17:00",
+      "endTime": "20:34",
       "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
       "announcement": {
         "id": "188884",
