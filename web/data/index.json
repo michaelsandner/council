@@ -1,34 +1,33 @@
 {
-  "generatedAt": "2026-12-09T04:09:03.677024Z",
+  "generatedAt": "2026-12-11T09:46:39.641644Z",
   "source": "https://www.buergerinfo-langenzenn.de",
   "parserVersion": 4,
   "meetings": [
-    {
-      "id": "3458",
-      "title": "Hauptausschuss",
-      "date": "2026-12-16",
-      "startTime": "18:00",
-      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
-      "announcement": {
-        "id": "188958",
-        "kind": "announcement",
-        "label": "BMÖffentliche Bekanntmachung",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=188958&type=do&smcmode=32832"
-      }
-    },
     {
       "id": "3457",
       "title": "Werkausschuss",
       "date": "2026-12-16",
       "startTime": "18:00",
-      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
+      "announcement": {
+        "id": "189170",
+        "kind": "announcement",
+        "label": "BMÖffentliche Bekanntmachung",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=189170&type=do&smcmode=32832"
+      }
     },
     {
       "id": "3456",
       "title": "Bau-, Umwelt- und Verkehrsausschuss",
       "date": "2026-12-15",
       "startTime": "17:00",
-      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
+      "announcement": {
+        "id": "189173",
+        "kind": "announcement",
+        "label": "BMÖffentliche Bekanntmachung",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=189173&type=do&smcmode=32832"
+      }
     },
     {
       "id": "3455",
@@ -3185,26 +3184,6 @@
       }
     },
     {
-      "id": "3173",
-      "title": "Werkausschuss",
-      "date": "2024-01-25",
-      "startTime": "16:00",
-      "endTime": "17:30",
-      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
-      "announcement": {
-        "id": "162529",
-        "kind": "announcement",
-        "label": "BMÖffentliche Bekanntmachung",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=162529&type=do&smcmode=32832"
-      },
-      "minutes": {
-        "id": "163309",
-        "kind": "minutes",
-        "label": "NÖNiederschrift -Bürgerinfo-",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=163309&type=do&smcmode=32832"
-      }
-    },
-    {
       "id": "3202",
       "title": "Hauptausschuss",
       "date": "2024-01-25",
@@ -3222,6 +3201,26 @@
         "kind": "minutes",
         "label": "NÖNiederschrift -Bürgerinfo-",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=167740&type=do&smcmode=32832"
+      }
+    },
+    {
+      "id": "3173",
+      "title": "Werkausschuss",
+      "date": "2024-01-25",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
+      "announcement": {
+        "id": "162529",
+        "kind": "announcement",
+        "label": "BMÖffentliche Bekanntmachung",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=162529&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "163309",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo-",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=163309&type=do&smcmode=32832"
       }
     },
     {
