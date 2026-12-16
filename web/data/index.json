@@ -1,8 +1,336 @@
 {
-  "generatedAt": "2026-12-11T09:46:39.641644Z",
+  "generatedAt": "2026-12-16T08:57:18.481170Z",
   "source": "https://www.buergerinfo-langenzenn.de",
   "parserVersion": 4,
   "meetings": [
+    {
+      "id": "3527",
+      "title": "Stadtrat Langenzenn",
+      "date": "2027-12-15",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3526",
+      "title": "Werkausschuss",
+      "date": "2027-12-08",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3525",
+      "title": "Hauptausschuss",
+      "date": "2027-12-08",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3524",
+      "title": "Bau-, Umwelt- und Verkehrsausschuss",
+      "date": "2027-12-07",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3523",
+      "title": "Stadtrat Langenzenn",
+      "date": "2027-11-24",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3522",
+      "title": "Sozial-, Bildungs- und Kulturausschuss",
+      "date": "2027-11-10",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3521",
+      "title": "Hauptausschuss",
+      "date": "2027-11-10",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3520",
+      "title": "Bau-, Umwelt- und Verkehrsausschuss",
+      "date": "2027-11-09",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3519",
+      "title": "Stadtrat Langenzenn",
+      "date": "2027-10-20",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3518",
+      "title": "Werkausschuss",
+      "date": "2027-10-13",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3517",
+      "title": "Hauptausschuss",
+      "date": "2027-10-13",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3516",
+      "title": "Bau-, Umwelt- und Verkehrsausschuss",
+      "date": "2027-10-12",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3515",
+      "title": "Stadtrat Langenzenn",
+      "date": "2027-09-22",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3514",
+      "title": "Sozial-, Bildungs- und Kulturausschuss",
+      "date": "2027-09-15",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3513",
+      "title": "Hauptausschuss",
+      "date": "2027-09-15",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3512",
+      "title": "Bau-, Umwelt- und Verkehrsausschuss",
+      "date": "2027-09-14",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3511",
+      "title": "Ferienausschuss",
+      "date": "2027-08-31",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3510",
+      "title": "Ferienausschuss",
+      "date": "2027-08-10",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3509",
+      "title": "Stadtrat Langenzenn",
+      "date": "2027-07-21",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3508",
+      "title": "Werkausschuss",
+      "date": "2027-07-07",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3507",
+      "title": "Hauptausschuss",
+      "date": "2027-07-07",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3506",
+      "title": "Bau-, Umwelt- und Verkehrsausschuss",
+      "date": "2027-07-06",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3505",
+      "title": "Stadtrat Langenzenn",
+      "date": "2027-06-16",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3504",
+      "title": "Sozial-, Bildungs- und Kulturausschuss",
+      "date": "2027-06-09",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3503",
+      "title": "Hauptausschuss",
+      "date": "2027-06-09",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3502",
+      "title": "Bau-, Umwelt- und Verkehrsausschuss",
+      "date": "2027-06-08",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3501",
+      "title": "Stadtrat Langenzenn",
+      "date": "2027-05-12",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3500",
+      "title": "Bau-, Umwelt- und Verkehrsausschuss",
+      "date": "2027-05-11",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3499",
+      "title": "Werkausschuss",
+      "date": "2027-05-04",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3498",
+      "title": "Hauptausschuss",
+      "date": "2027-05-04",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3497",
+      "title": "Stadtrat Langenzenn",
+      "date": "2027-04-14",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3496",
+      "title": "Sozial-, Bildungs- und Kulturausschuss",
+      "date": "2027-04-07",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3495",
+      "title": "Hauptausschuss",
+      "date": "2027-04-07",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3494",
+      "title": "Bau-, Umwelt- und Verkehrsausschuss",
+      "date": "2027-04-06",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3493",
+      "title": "Stadtrat Langenzenn",
+      "date": "2027-03-17",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3492",
+      "title": "Werkausschuss",
+      "date": "2027-03-10",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3491",
+      "title": "Hauptausschuss",
+      "date": "2027-03-10",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3490",
+      "title": "Bau-, Umwelt- und Verkehrsausschuss",
+      "date": "2027-03-09",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3489",
+      "title": "Bürgerversammlung",
+      "date": "2027-02-25",
+      "startTime": "18:00"
+    },
+    {
+      "id": "3488",
+      "title": "Stadtrat Langenzenn",
+      "date": "2027-02-24",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3487",
+      "title": "Sozial-, Bildungs- und Kulturausschuss",
+      "date": "2027-02-17",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3486",
+      "title": "Hauptausschuss",
+      "date": "2027-02-17",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3485",
+      "title": "Bau-, Umwelt- und Verkehrsausschuss",
+      "date": "2027-02-16",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3484",
+      "title": "Stadtrat Langenzenn",
+      "date": "2027-01-27",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3483",
+      "title": "Sozial-, Bildungs- und Kulturausschuss",
+      "date": "2027-01-20",
+      "startTime": "18:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3482",
+      "title": "Hauptausschuss",
+      "date": "2027-01-20",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
+    {
+      "id": "3481",
+      "title": "Bau-, Umwelt- und Verkehrsausschuss",
+      "date": "2027-01-19",
+      "startTime": "17:00",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1"
+    },
     {
       "id": "3457",
       "title": "Werkausschuss",
@@ -21,6 +349,7 @@
       "title": "Bau-, Umwelt- und Verkehrsausschuss",
       "date": "2026-12-15",
       "startTime": "17:00",
+      "endTime": "19:15",
       "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
       "announcement": {
         "id": "189173",
@@ -1418,26 +1747,6 @@
       }
     },
     {
-      "id": "3372",
-      "title": "Stadtrat Langenzenn",
-      "date": "2025-07-23",
-      "startTime": "18:00",
-      "endTime": "19:37",
-      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
-      "announcement": {
-        "id": "176962",
-        "kind": "announcement",
-        "label": "BMÖffentliche Bekanntmachung",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=176962&type=do&smcmode=32832"
-      },
-      "minutes": {
-        "id": "181345",
-        "kind": "minutes",
-        "label": "NÖNiederschrift -Bürgerinfo- BIS",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181345&type=do&smcmode=32832"
-      }
-    },
-    {
       "id": "3307",
       "title": "Bau-, Umwelt- und Verkehrsausschuss",
       "date": "2025-07-23",
@@ -1458,23 +1767,23 @@
       }
     },
     {
-      "id": "3308",
-      "title": "Werkausschuss",
-      "date": "2025-07-22",
-      "startTime": "16:00",
-      "endTime": "17:17",
+      "id": "3372",
+      "title": "Stadtrat Langenzenn",
+      "date": "2025-07-23",
+      "startTime": "18:00",
+      "endTime": "19:37",
       "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
       "announcement": {
-        "id": "176892",
+        "id": "176962",
         "kind": "announcement",
         "label": "BMÖffentliche Bekanntmachung",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=176892&type=do&smcmode=32832"
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=176962&type=do&smcmode=32832"
       },
       "minutes": {
-        "id": "183587",
+        "id": "181345",
         "kind": "minutes",
-        "label": "NÖNiederschrift -Bürgerinfo-BIS",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=183587&type=do&smcmode=32832"
+        "label": "NÖNiederschrift -Bürgerinfo- BIS",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181345&type=do&smcmode=32832"
       }
     },
     {
@@ -1498,6 +1807,26 @@
       }
     },
     {
+      "id": "3308",
+      "title": "Werkausschuss",
+      "date": "2025-07-22",
+      "startTime": "16:00",
+      "endTime": "17:17",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
+      "announcement": {
+        "id": "176892",
+        "kind": "announcement",
+        "label": "BMÖffentliche Bekanntmachung",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=176892&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "183587",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo-BIS",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=183587&type=do&smcmode=32832"
+      }
+    },
+    {
       "id": "3368",
       "title": "Redaktionsausschuss",
       "date": "2025-07-18",
@@ -1515,46 +1844,6 @@
         "kind": "minutes",
         "label": "NÖNiederschrift -Bürgerinfo-BIS",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181460&type=do&smcmode=32832"
-      }
-    },
-    {
-      "id": "3369",
-      "title": "Stadtrat Langenzenn",
-      "date": "2025-07-15",
-      "startTime": "17:12",
-      "endTime": "17:28",
-      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
-      "announcement": {
-        "id": "176715",
-        "kind": "announcement",
-        "label": "BMÖffentliche Bekanntmachung",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=176715&type=do&smcmode=32832"
-      },
-      "minutes": {
-        "id": "178594",
-        "kind": "minutes",
-        "label": "NÖNiederschrift -Bürgerinfo-BIS",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=178594&type=do&smcmode=32832"
-      }
-    },
-    {
-      "id": "3366",
-      "title": "Hauptausschuss",
-      "date": "2025-07-15",
-      "startTime": "16:00",
-      "endTime": "17:12",
-      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
-      "announcement": {
-        "id": "176714",
-        "kind": "announcement",
-        "label": "BMÖffentliche Bekanntmachung",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=176714&type=do&smcmode=32832"
-      },
-      "minutes": {
-        "id": "179513",
-        "kind": "minutes",
-        "label": "NÖNiederschrift -Bürgerinfo-BIS",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=179513&type=do&smcmode=32832"
       }
     },
     {
@@ -1578,6 +1867,46 @@
       }
     },
     {
+      "id": "3366",
+      "title": "Hauptausschuss",
+      "date": "2025-07-15",
+      "startTime": "16:00",
+      "endTime": "17:12",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
+      "announcement": {
+        "id": "176714",
+        "kind": "announcement",
+        "label": "BMÖffentliche Bekanntmachung",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=176714&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "179513",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo-BIS",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=179513&type=do&smcmode=32832"
+      }
+    },
+    {
+      "id": "3369",
+      "title": "Stadtrat Langenzenn",
+      "date": "2025-07-15",
+      "startTime": "17:12",
+      "endTime": "17:28",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
+      "announcement": {
+        "id": "176715",
+        "kind": "announcement",
+        "label": "BMÖffentliche Bekanntmachung",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=176715&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "178594",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo-BIS",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=178594&type=do&smcmode=32832"
+      }
+    },
+    {
       "id": "3364",
       "title": "Redaktionsausschuss",
       "date": "2025-07-11",
@@ -1598,26 +1927,6 @@
       }
     },
     {
-      "id": "3305",
-      "title": "Stadtrat Langenzenn",
-      "date": "2025-07-08",
-      "startTime": "16:00",
-      "endTime": "18:19",
-      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
-      "announcement": {
-        "id": "176526",
-        "kind": "announcement",
-        "label": "BMÖffentliche Bekanntmachung",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=176526&type=do&smcmode=32832"
-      },
-      "minutes": {
-        "id": "181344",
-        "kind": "minutes",
-        "label": "NÖNiederschrift -Bürgerinfo- BIS",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181344&type=do&smcmode=32832"
-      }
-    },
-    {
       "id": "3363",
       "title": "Redaktionsausschuss",
       "date": "2025-07-08",
@@ -1635,6 +1944,26 @@
         "kind": "minutes",
         "label": "NÖNiederschrift -Bürgerinfo-BIS",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181457&type=do&smcmode=32832"
+      }
+    },
+    {
+      "id": "3305",
+      "title": "Stadtrat Langenzenn",
+      "date": "2025-07-08",
+      "startTime": "16:00",
+      "endTime": "18:19",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
+      "announcement": {
+        "id": "176526",
+        "kind": "announcement",
+        "label": "BMÖffentliche Bekanntmachung",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=176526&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "181344",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo- BIS",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181344&type=do&smcmode=32832"
       }
     },
     {
@@ -1836,26 +2165,6 @@
       }
     },
     {
-      "id": "3356",
-      "title": "Redaktionsausschuss",
-      "date": "2025-06-03",
-      "startTime": "10:30",
-      "endTime": "10:53",
-      "location": "Rathaus, Friedrich-Ebert-Str. 7, Langenzenn, 1. Stock Besprechungszimmer W1.12",
-      "announcement": {
-        "id": "175585",
-        "kind": "announcement",
-        "label": "BMÖffentliche Bekanntmachung",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=175585&type=do&smcmode=32832"
-      },
-      "minutes": {
-        "id": "181376",
-        "kind": "minutes",
-        "label": "NÖNiederschrift -Bürgerinfo- BIS",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181376&type=do&smcmode=32832"
-      }
-    },
-    {
       "id": "3350",
       "title": "Hauptausschuss",
       "date": "2025-06-03",
@@ -1873,6 +2182,26 @@
         "kind": "minutes",
         "label": "NÖNiederschrift -Bürgerinfo-BIS",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=179508&type=do&smcmode=32832"
+      }
+    },
+    {
+      "id": "3356",
+      "title": "Redaktionsausschuss",
+      "date": "2025-06-03",
+      "startTime": "10:30",
+      "endTime": "10:53",
+      "location": "Rathaus, Friedrich-Ebert-Str. 7, Langenzenn, 1. Stock Besprechungszimmer W1.12",
+      "announcement": {
+        "id": "175585",
+        "kind": "announcement",
+        "label": "BMÖffentliche Bekanntmachung",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=175585&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "181376",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo- BIS",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181376&type=do&smcmode=32832"
       }
     },
     {
@@ -1896,26 +2225,6 @@
       }
     },
     {
-      "id": "3352",
-      "title": "Redaktionsausschuss",
-      "date": "2025-05-27",
-      "startTime": "08:30",
-      "endTime": "08:49",
-      "location": "Rathaus, Friedrich-Ebert-Str. 7, Langenzenn, 1. Stock Besprechungszimmer W1.12",
-      "announcement": {
-        "id": "175359",
-        "kind": "announcement",
-        "label": "BMÖffentliche Bekanntmachung",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=175359&type=do&smcmode=32832"
-      },
-      "minutes": {
-        "id": "181374",
-        "kind": "minutes",
-        "label": "NÖNiederschrift -Bürgerinfo-BIS",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181374&type=do&smcmode=32832"
-      }
-    },
-    {
       "id": "3299",
       "title": "Bau-, Umwelt- und Verkehrsausschuss",
       "date": "2025-05-27",
@@ -1933,6 +2242,26 @@
         "kind": "minutes",
         "label": "NÖNiederschrift -Bürgerinfo-BIS",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=179547&type=do&smcmode=32832"
+      }
+    },
+    {
+      "id": "3352",
+      "title": "Redaktionsausschuss",
+      "date": "2025-05-27",
+      "startTime": "08:30",
+      "endTime": "08:49",
+      "location": "Rathaus, Friedrich-Ebert-Str. 7, Langenzenn, 1. Stock Besprechungszimmer W1.12",
+      "announcement": {
+        "id": "175359",
+        "kind": "announcement",
+        "label": "BMÖffentliche Bekanntmachung",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=175359&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "181374",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo-BIS",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181374&type=do&smcmode=32832"
       }
     },
     {
@@ -2016,26 +2345,6 @@
       }
     },
     {
-      "id": "3345",
-      "title": "Redaktionsausschuss",
-      "date": "2025-05-06",
-      "startTime": "10:30",
-      "endTime": "11:30",
-      "location": "Rathaus, Friedrich-Ebert-Str. 7, Langenzenn, 1. Stock Besprechungszimmer W1.12",
-      "announcement": {
-        "id": "174715",
-        "kind": "announcement",
-        "label": "BMÖffentliche Bekanntmachung",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=174715&type=do&smcmode=32832"
-      },
-      "minutes": {
-        "id": "181367",
-        "kind": "minutes",
-        "label": "NÖNiederschrift -Bürgerinfo- BIS",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181367&type=do&smcmode=32832"
-      }
-    },
-    {
       "id": "3293",
       "title": "Hauptausschuss",
       "date": "2025-05-06",
@@ -2053,6 +2362,26 @@
         "kind": "minutes",
         "label": "NÖNiederschrift -Bürgerinfo-BIS",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=179503&type=do&smcmode=32832"
+      }
+    },
+    {
+      "id": "3345",
+      "title": "Redaktionsausschuss",
+      "date": "2025-05-06",
+      "startTime": "10:30",
+      "endTime": "11:30",
+      "location": "Rathaus, Friedrich-Ebert-Str. 7, Langenzenn, 1. Stock Besprechungszimmer W1.12",
+      "announcement": {
+        "id": "174715",
+        "kind": "announcement",
+        "label": "BMÖffentliche Bekanntmachung",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=174715&type=do&smcmode=32832"
+      },
+      "minutes": {
+        "id": "181367",
+        "kind": "minutes",
+        "label": "NÖNiederschrift -Bürgerinfo- BIS",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=181367&type=do&smcmode=32832"
       }
     },
     {
@@ -2194,20 +2523,6 @@
       }
     },
     {
-      "id": "3287",
-      "title": "Werkausschuss",
-      "date": "2025-03-27",
-      "startTime": "16:00",
-      "endTime": "16:16",
-      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
-      "announcement": {
-        "id": "173480",
-        "kind": "announcement",
-        "label": "BMÖffentliche Bekanntmachung",
-        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=173480&type=do&smcmode=32832"
-      }
-    },
-    {
       "id": "3288",
       "title": "Hauptausschuss",
       "date": "2025-03-27",
@@ -2225,6 +2540,20 @@
         "kind": "minutes",
         "label": "NÖNiederschrift -Bürgerinfo-BIS",
         "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=178596&type=do&smcmode=32832"
+      }
+    },
+    {
+      "id": "3287",
+      "title": "Werkausschuss",
+      "date": "2025-03-27",
+      "startTime": "16:00",
+      "endTime": "16:16",
+      "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
+      "announcement": {
+        "id": "173480",
+        "kind": "announcement",
+        "label": "BMÖffentliche Bekanntmachung",
+        "sourceUrl": "https://www.buergerinfo-langenzenn.de/getfile.php?id=173480&type=do&smcmode=32832"
       }
     },
     {
