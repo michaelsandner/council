@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:57:18.481170Z",
+  "generatedAt": "2026-12-22T01:33:09.087987Z",
   "source": "https://www.buergerinfo-langenzenn.de",
   "parserVersion": 4,
   "meetings": [
@@ -336,6 +336,7 @@
       "title": "Werkausschuss",
       "date": "2026-12-16",
       "startTime": "18:00",
+      "endTime": "19:50",
       "location": "Sitzungssaal des Alten Rathauses in Langenzenn, Prinzregentenplatz 1",
       "announcement": {
         "id": "189170",
@@ -422,7 +423,7 @@
       }
     },
     {
-      "id": "2026-11-19-b-rgerversammlung",
+      "id": "3468",
       "title": "Bürgerversammlung",
       "date": "2026-11-19",
       "startTime": "19:00",
